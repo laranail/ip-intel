@@ -24,6 +24,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   new. `tests/Unit/DeclaredRequirementsTest.php` now fails when `src/` uses an Illuminate component,
   facade or global helper that `require` does not name.
 
+### Fixed
+
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
+
 ## [0.1.0] - 2026-08-14
 
 ### Added
