@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
 ### Changed -- `laravel/framework` floor raised to 13.46
 
 - `laravel/framework` now requires `^13.46`. Releases from 13.0.0 to 13.45.x are named by security
@@ -78,4 +80,5 @@ Threat signals are **nullable, not false**: `false` means a source looked and fo
 means nobody looked. A guard that treats an unanswered question as "not a proxy" stops working the
 day its provider key expires, silently.
 
-[Unreleased]: https://github.com/laranail/ip-intel/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/laranail/ip-intel/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/laranail/ip-intel/compare/v0.1.0...v0.1.1
